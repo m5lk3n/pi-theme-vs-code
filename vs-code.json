@@ -1,8 +1,8 @@
 {
+  "$schema": "https://pi.dev/schemas/theme.schema.json",
   "name": "vs-code",
   "appearance": "dark",
   "colors": {
-
     "accent": "#57a3f8",
     "border": "#303b45",
     "text": "#bbbebf",
@@ -12,15 +12,10 @@
     "error": "#c93c37",
     "warning": "#cd861a",
     "selectedBg": "#191a1b",
-
-
-
     "userMessageBg": "#191a1b",
     "userMessageText": "#bbbebf",
     "thinkingText": "#8c8c8c",
     "toolTitle": "#48a0c7",
-
-
     "bashMode": "#191a1b",
     "borderAccent": "#57a3f8",
     "borderMuted": "#303b45",
