@@ -21,3 +21,4 @@ Or, get Pi itself to install it for you :wink:
 
 - [Pi on Github](https://github.com/earendil-works/pi/)
 - [Customize Pi with themes](https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/themes.md)
+- See also [awesome-pi-themes](https://github.com/isashi/awesome-pi-themes/)
